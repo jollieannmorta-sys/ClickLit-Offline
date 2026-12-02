@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClickLit – Clicking Toward Literacy</title>
+<meta name="description" content="ClickLit: Clicking Toward Literacy. Reading games from phonics to comprehension, with listen-and-read pronunciation check-ups.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1e88e5">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="deco" aria-hidden="true"><span>🌴</span><span>🐚</span><span>⛵</span><span>🧭</span><span>🌊</span><span>🦜</span></div>
+
+<header class="top">
+  <button id="homeBtn" class="logo" aria-label="Back to the map"><img class="brand-logo" src="logo.png" alt="Froilan E. Lopez Elementary School logo"><span class="brand-text"><span id="homeTitle">ClickLit</span><small id="homeSchool">Clicking Toward Literacy</small></span></button>
+  <div class="right">
+    <div id="who" class="who"></div>
+    <button id="soundBtn" aria-label="Turn sounds on or off" title="Sounds">🔊</button>
+  </div>
+</header>
+
+<main id="app" aria-live="polite"></main>
+
+<footer>
+  <img class="foot-logo" src="logo.png" alt="">
+  <p class="school" id="footSchool">Froilan E. Lopez Elementary School · Tayabas City</p>
+  <p class="credit" id="credit">👩‍🏫 Made with ❤️ by Teacher Jollie</p>
+  <p>🎧 Tap <b>Listen</b> to hear a word. 🎤 Tap <b>Say it</b> to check your reading. Best on Chrome or Edge.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="builder.js"></script>
+<script src="app.js"></script>
+<script>
+  try { if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) navigator.serviceWorker.register("sw.js"); } catch (e) {}
+</script>
+</body>
+</html>
